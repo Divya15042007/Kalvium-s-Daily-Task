@@ -1,0 +1,18 @@
+{
+  "name": "express-itinerary-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Express route prototype for collaborative travel itineraries",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "zod": "^4.6.7"
+  }
+}
